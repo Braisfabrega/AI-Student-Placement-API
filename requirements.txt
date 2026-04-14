@@ -1,0 +1,24 @@
+# Core ML
+numpy
+pandas
+scikit-learn==1.7.2
+joblib
+
+# API
+fastapi
+uvicorn[standard]
+
+# Validation
+pydantic
+
+# Configuration + Data formats
+pydantic-settings
+python-dotenv
+pyarrow
+
+# NEW in Session 7: YAML config for deployment criteria
+pyyaml==6.0.3
+
+# Testing (Session 11)
+pytest==8.3.5
+httpx==0.28.1

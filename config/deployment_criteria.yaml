@@ -1,0 +1,10 @@
+# Deployment Criteria for Student Placement Prediction Model
+
+deployment_criteria:
+  min_precision: 0.75    # At least 75% of positive predictions correct
+  min_recall: 0.70       # Catch at least 70% of actual placed students
+  min_f1_score: 0.72     # Balance between precision and recall
+  min_roc_auc: 0.80      # Good discrimination ability
+
+  # Context: recall > precision
+  # False negatives (missed placements) cost more than false positives (unnecessary follow-up)
